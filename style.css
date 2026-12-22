@@ -270,3 +270,22 @@ footer p {
         transition: none !important;
     }
 }
+/* BOTON WHATSAPP */
+.whatsapp-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 18px 30px;
+    background: #ffca28;
+    color: #080808;
+    text-decoration: none;
+    font-weight: 900;
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.whatsapp-btn:hover {
+    background: #e32626;
+    color: white;
+    transform: translateY(-3px);
+}
