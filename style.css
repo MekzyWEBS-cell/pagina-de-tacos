@@ -359,3 +359,58 @@ footer p {
         grid-template-columns: 1fr;
     }
 }
+
+/* ESPECIALIDAD */
+
+#especialidad {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    text-align: left !important;
+    background:
+        linear-gradient(90deg, #080808 5%, rgba(8,8,8,0.85) 50%, rgba(8,8,8,0.2)),
+        url('https://images.unsplash.com/photo-1547592180-85f173990554?w=1600&q=90')
+        center/cover no-repeat;
+}
+
+.especialidad-content {
+    max-width: 650px;
+}
+
+.especialidad-label {
+    color: #ffca28 !important;
+    font-weight: 900;
+    letter-spacing: 4px;
+    font-size: 11px !important;
+    margin-bottom: 20px;
+}
+
+#especialidad h2 {
+    font-size: clamp(45px, 7vw, 85px);
+    line-height: 1;
+}
+
+#especialidad h2 span {
+    color: #e32626;
+}
+
+#especialidad p {
+    margin-top: 20px;
+}
+
+.especialidad-content a {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 17px 30px;
+    background: #ffca28;
+    color: #080808;
+    text-decoration: none;
+    font-weight: 900;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.especialidad-content a:hover {
+    background: #e32626;
+    color: white;
+}
