@@ -407,6 +407,31 @@ footer p {
     text-decoration: none;
     font-weight: 900;
     font-size: 12px;
+    .contacto-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.contacto-card {
+    background: #151515;
+    border: 1px solid #292929;
+    border-top: 3px solid #ffca28;
+    padding: 35px 20px;
+    border-radius: 8px;
+}
+
+.contacto-card h3 {
+    color: #ffca28;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.contacto-card p {
+    color: #ffffff;
+    line-height: 1.8;
+}
     transition: 0.3s;
 }
 
